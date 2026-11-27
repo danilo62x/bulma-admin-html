@@ -6,8 +6,6 @@
 
 Bulma Admin / HTML é a versão sem framework do layout admin em Bulma: 25 páginas HTML estáticas com a mesma identidade visual dos templates Vue, React, Angular e Laravel. Não há etapa de build nem dependência de runtime. Layout, menu, autenticação simulada, troca de tema e i18n são resolvidos por alguns arquivos pequenos de JavaScript puro, então as páginas podem ser coladas em qualquer backend. Inclui tema claro e escuro, três idiomas e manifest de PWA com service worker.
 
-Preview ao vivo: https://template.dev.br/preview/bulma-admin-html/
-
 ## Páginas incluídas
 
 25 páginas HTML na raiz do repositório:
@@ -111,11 +109,7 @@ Este repositório é uma das cinco implementações do mesmo layout admin em Bul
 - Angular 19: https://github.com/danilo62x/bulma-admin-angular
 - Laravel 11 + Blade: https://github.com/danilo62x/bulma-admin-laravel
 
-O catálogo completo de templates gratuitos e pagos está em https://template.dev.br
-
-## Apoie o projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele economizou seu tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=bulma-admin-html
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
